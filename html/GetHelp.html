@@ -1,0 +1,65 @@
+<html>
+<head>
+    <title>Get Help - Intan's Hopeful Minds Centre </title>
+    <link rel="stylesheet" href="../css/GetHelp.css">
+	<script src="../js/GetHelp.js" ></script>
+</head>
+<body>
+    <header><img src="../images/LogoCentre.png" alt="Mental Health Guidance Centre Logo" class="logo">
+        <nav>
+    <ul>
+        <li><a href="../index.html">Home</a></li>
+        <li><a href="../html/AboutUs.html">About Us</a></li>
+        <li><a href="../html/Services.html">Services</a></li>
+        <li><a href="../html/Feedback.html">Feedback</a></li>
+        <li>
+            <a href="#">More</a>
+            <ul class="dropdown">
+                <li><a href="../html/GetHelp.html">Get Help</a></li>
+                <li><a href="../html/Faqs.html">FAQs</a></li>
+            </ul>
+        </li>
+    </ul>
+</nav>
+    </header>
+    <main>
+        <section class="hero">
+            <h1>Get Help</h1>
+            <p>If you or someone you know is experiencing mental health challenges, we are here to provide support.</p>
+        </section>
+
+        <section class="get-help-info">
+            <h2>Available Support Services</h2>
+            <p>We offer various types of support, including:</p>
+            <ul>
+                <li>Confidential counseling services</li>
+                <li>Emergency crisis support</li>
+                <li>Self-help resources</li>
+                <li>Referral to mental health professionals</li>
+            </ul>
+            <p>If you need immediate help, please contact our helpline at <strong>1-800-400-3322</strong> or visit your nearest healthcare facility.</p>
+        </section>
+
+        <section class="help-form">
+            <h2>Request Help</h2>
+            <p>Please fill out the form below to request assistance. Our team will get in touch with you shortly.</p>
+            <form id ="helpForm" onsubmit="return getHelp()">
+                <label for="name">Full Name</label>
+                <input type="text" id="name" name="name" required placeholder="Enter your full name">
+
+                <label for="email">Email Address</label>
+                <input type="email" id="email" name="email" required placeholder="Enter your email">
+
+                <label for="message">Describe Your Situation</label>
+                <textarea id="message" name="message" required placeholder="Please describe the support you're seeking..."></textarea>
+
+                <button type="submit">Submit Request</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2024 Intan's Hopeful Minds Centre. All rights reserved.</p>
+    </footer>
+</body>
+</html>

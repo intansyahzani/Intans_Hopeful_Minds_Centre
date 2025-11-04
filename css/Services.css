@@ -1,0 +1,238 @@
+* {
+  box-sizing: border-box;
+  font-family: 'Arial', sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background-color: #f7f9fc;
+  color: #333;
+  line-height: 1.6;
+  font-size: 1rem;
+}
+
+header {
+  background-color: #00695c;  
+  padding: 1rem 2rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  position: fixed;
+  top: 0;
+  width: 100%;
+  z-index: 1000;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.15);
+}
+
+header .logo {
+  height: 50px;
+}
+
+nav ul {
+  list-style-type: none;
+  display: flex;
+}
+
+nav ul li {
+  margin: 0 20px;
+  position: relative; 
+}
+
+nav ul li a {
+  color: #fff;
+  white-space: nowrap;
+  text-decoration: none;
+  font-size: 1.1rem;
+  padding: 10px 15px;
+  border-radius: 25px;
+  transition: background-color 0.3s ease, transform 0.3s ease;
+}
+
+nav ul li a:hover {
+  background-color: rgba(255, 255, 255, 0.2);
+  transform: translateY(-2px);
+  white-space: nowrap;
+}
+
+/* Dropdown Menu Styling */
+nav ul li .dropdown {
+  display: none; 
+  position: absolute; 
+  top: 100%;
+  left: 0;
+  background-color: #004d40;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2); 
+  border-radius: 8px;
+  list-style: none;
+  z-index: 1000;
+  padding: 10px 0;
+}
+
+nav ul li .dropdown li {
+  margin: 0;
+}
+
+nav ul li .dropdown li a {
+  padding: 10px 15px;
+  display: block;
+  color: #fff;
+  text-decoration: none;
+  transition: background-color 0.3s ease;
+}
+
+nav ul li .dropdown li a:hover {
+  background-color: rgba(255, 255, 255, 0.2);
+}
+
+nav ul li:hover .dropdown {
+  display: block; 
+}
+
+main {
+  margin-top: 70px; 
+  padding: 40px 20px;
+  text-align: left;
+}
+
+.page-header {
+  position: relative;
+  text-align: center;
+  padding: 100px 20px;
+  overflow: hidden;
+  min-height: 300px;
+}
+
+.page-header::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: url('../images/Relaxing.jpg') no-repeat center/cover;
+  filter: blur(4px);
+  z-index: 0;
+}
+
+.page-header h1 {
+  position: relative;
+  z-index: 1;
+  color: #fff;
+  font-size: 3.2rem;
+  font-family: 'Merriweather', serif;
+  font-weight: 900;
+  text-transform: uppercase;
+  letter-spacing: 3px;
+  margin-bottom: 1.5rem;
+  text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.7);
+  animation: fadeInZoom 1s ease-out forwards; 
+}
+
+.page-header p {
+  position: relative;
+  z-index: 1;
+  font-family: 'Open Sans', sans-serif;
+  color: #fff;
+  font-size: 1.3rem;
+  max-width: 800px;
+  margin: 0 auto;
+  line-height: 1.8;
+  text-shadow: 1px 1px 6px rgba(0, 0, 0, 0.5);
+  animation: fadeInZoom 1.5s ease-out forwards; 
+}
+
+.service {
+  background-color: #fffff; 
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1); 
+  margin: 20px auto;
+  padding: 20px 30px;
+  max-width: 800px;
+  text-align: left;
+  animation: fadeInZoom 1s ease-out forwards; 
+}
+
+.service h2 {
+  font-family: 'Poppins', sans-serif;
+  font-size: 1.5rem;
+  color: #00796b;
+  font-weight: bold;
+  margin-bottom: 15px;
+}
+
+.service p {
+  font-size: 1.1rem;
+  color: #333;
+  margin-bottom: 20px;
+}
+
+.service .cta-button {
+  display: inline-block;
+  background-color: #00ab7e; 
+  color: white;
+  padding: 10px 13px;
+  text-decoration: none;
+  font-size: 1.0rem;
+  margin: 10px;
+  border-radius: 30px;
+  transition: background-color 0.3s ease, transform 0.3s ease;
+  animation: fadeInZoom 0.2s ease-in-out; 
+}
+
+.service .cta-button:hover {
+  background-color: #005f56; 
+  transform: translateY(-2px);
+}
+
+footer {
+    text-align: center;
+    padding: 15px;
+    background-color: #00695c;
+    color: white;
+    font-family: 'Roboto', sans-serif;
+}
+
+/* Keyframe Animation */
+@keyframes fadeInZoom {
+  0% {
+    opacity: 0;
+    transform: scale(0.8);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  header {
+    padding: 1rem;
+  }
+
+  nav ul {
+    flex-direction: row;
+    align-items: center;
+  }
+
+  nav ul li {
+    margin: 10px 0;
+  }
+
+  .page-header h1 {
+    font-size: 2.5rem;
+  }
+
+  .page-header p {
+    font-size: 1.1rem;
+  }
+
+  .service h2 {
+    font-size: 1.8rem;
+  }
+
+  .service p {
+    font-size: 1rem;
+  }
+}

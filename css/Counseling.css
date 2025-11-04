@@ -1,0 +1,297 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: 'Arial', sans-serif;
+}
+
+body {
+  background: linear-gradient(to bottom, #e0f7fa, #ffffff);
+  color: #333;
+  line-height: 1.8;
+  overflow-x: hidden;
+}
+
+/* Header */
+header {
+  background-color: #00695c; 
+  padding: 1rem 2rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  position: fixed;
+  top: 0;
+  width: 100%;
+  z-index: 1000;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+  animation: slideInDown 1s ease;
+}
+
+.logo {
+  height: 50px;
+}
+
+nav ul {
+  list-style-type: none;
+  display: flex;
+}
+
+nav ul li {
+  margin: 0 20px;
+  position: relative; 
+}
+
+nav ul li a {
+  color: #fff;
+  white-space: nowrap;
+  text-decoration: none;
+  font-size: 1.1rem;
+  padding: 10px 15px;
+  border-radius: 25px;
+  transition: background-color 0.3s ease, transform 0.3s ease;
+}
+
+nav ul li a:hover {
+  background-color: rgba(255, 255, 255, 0.2);
+  transform: translateY(-2px);
+  white-space: nowrap;
+}
+
+/* Dropdown Menu Styling */
+nav ul li .dropdown {
+  display: none; 
+  position: absolute; 
+  top: 100%;
+  left: 0;
+  background-color: #004d40;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2); 
+  border-radius: 8px;
+  list-style: none;
+  z-index: 1000;
+  padding: 10px 0;
+}
+
+nav ul li .dropdown li {
+  margin: 0;
+}
+
+nav ul li .dropdown li a {
+  padding: 10px 15px;
+  display: block;
+  color: #fff;
+  text-decoration: none;
+  transition: background-color 0.3s ease;
+}
+
+nav ul li .dropdown li a:hover {
+  background-color: rgba(255, 255, 255, 0.2);
+}
+
+/* Show dropdown on hover */
+nav ul li:hover .dropdown {
+  display: block; 
+}
+
+main {
+  padding: 60px 20px;
+  margin-top: 70px; 
+  background: #f9f9f9;
+}
+
+/* Services Section */
+.services-section {
+  background: linear-gradient(to bottom, #e8f5e9, #ffffff); 
+  padding: 50px;
+  margin: 40px auto;
+  border-radius: 15px;
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+  animation: fadeIn 1s ease-in-out;
+}
+
+.services-section h2 {
+  font-size: 2rem;
+  color: #004d40;
+  margin-bottom: 30px;
+  text-align: center;
+}
+
+.services-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.service-item {
+  background: #ffffff; 
+  padding: 25px;
+  flex: 1 1 calc(45% - 20px); 
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.service-item h3 {
+  font-size: 1.5rem;
+  color: #00695c; 
+  margin-bottom: 15px;
+}
+
+.service-item p {
+  font-size: 1rem;
+  color: #555;
+  line-height: 1.6;
+}
+
+.service-item:hover {
+  transform: translateY(-5px); 
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.2);
+}
+
+/* Counseling Form Section */
+.counseling-form-section {
+  background: linear-gradient(to bottom, #e8f5e9, #ffffff); 
+  padding: 50px;
+  margin: 40px auto;
+  max-width: 600px;
+  border-radius: 15px;
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+  animation: fadeIn 1s ease-in-out;
+  text-align: center;
+}
+
+.counseling-form-section h2 {
+  font-size: 1.5rem;
+  color: #004d40; 
+  margin-bottom: 20px;
+}
+
+.counseling-form-section p {
+  font-size: 1.1rem;
+  color: #555;
+  margin-bottom: 30px;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+}
+
+label {
+  font-weight: bold;
+  font-size: 1rem;
+  color: #333;
+  align-self: flex-start;
+}
+
+input[type="text"],
+input[type="email"],
+textarea {
+  width: 100%;
+  max-width: 700px;
+  padding: 15px;
+  font-size: 1rem;
+  border: 2px solid #ddd;
+  border-radius: 10px;
+  background: #f8f9fa; 
+  transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+input[type="text"]:focus,
+input[type="email"]:focus,
+textarea:focus {
+  border-color: #004d40; 
+  box-shadow: 0 0 10px rgba(0, 77, 64, 0.3);
+  outline: none;
+}
+
+textarea {
+  resize: none;
+  height: 150px;
+}
+
+input[type="submit"] {
+  background: linear-gradient(to right, #00796b, #004d40);
+  color: #fff;
+  border: none;
+  padding: 15px 30px;
+  font-size: 1.2rem;
+  font-weight: bold;
+  border-radius: 50px;
+  cursor: pointer;
+  transition: background 0.3s ease, transform 0.3s ease;
+}
+
+input[type="submit"]:hover {
+  background: linear-gradient(to right, #004d40, #00251a); 
+  transform: translateY(-3px);
+}
+
+/* Success Message */
+#successMessage {
+  background-color: #dff0d8;
+  color: #3c763d;
+  padding: 15px;
+  border-radius: 8px;
+  margin-top: 20px;
+  text-align: center;
+  font-weight: bold;
+  font-size: 1.1rem;
+}
+
+footer {
+    text-align: center;
+    padding: 15px;
+    background-color: #00695c;
+    color: white;
+    font-family: 'Roboto', sans-serif;
+}
+
+/* Keyframe Animation */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Responsive Design*/
+@media (max-width: 768px) {
+	header {
+    padding: 1rem;
+  }
+  nav ul {
+    flex-direction: row;
+    align-items: center;
+  }
+  nav ul li {
+    margin: 10px 0;
+  }
+   services-container {
+    flex-direction: column; 
+  }
+  .service-item {
+    flex: 1 1 100%; 
+  }
+  .counseling-form-section {
+    padding: 30px;
+    margin: 20px;
+  }
+
+  input[type="text"],
+  input[type="email"],
+  textarea {
+    width: 100%;
+  }
+
+  input[type="submit"] {
+    font-size: 1rem;
+    padding: 12px 25px;
+  }
+}

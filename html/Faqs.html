@@ -1,0 +1,90 @@
+<html>
+<head>
+  <title>FAQs - Intan's Hopeful Mind Centre</title>
+  <link rel="stylesheet" href="../css/Faqs.css">
+</head>
+<body>
+
+<header>
+  <img src="../images/LogoCentre.png" alt="Mental Health Guidance Centre Logo" class="logo">
+  <nav>
+    <ul>
+      <li><a href="../index.html">Home</a></li>
+      <li><a href="../html/AboutUs.html">About Us</a></li>
+      <li><a href="../html/Services.html">Services</a></li>
+      <li><a href="../html/Feedback.html">Feedback</a></li>
+      <li>
+        <a href="#">More</a>
+        <ul class="dropdown">
+          <li><a href="../html/GetHelp.html">Get Help</a></li>
+          <li><a href="../html/Faqs.html">FAQs</a></li>
+        </ul>
+      </li>
+    </ul>
+  </nav>
+</header>
+
+<main>
+  <div class="faq-container">
+    <h1>Frequently Asked Questions (FAQs)</h1>
+
+    <div class="faq-item">
+      <div class="faq-question">What services does Intan's Hopeful Mind Centre offer?</div>
+      <div class="faq-answer">
+        We offer personalized counseling, group therapy sessions, mental health workshops, and community outreach programs to support individuals on their journey to emotional well-being.
+      </div>
+    </div>
+    
+    <div class="faq-item">
+      <div class="faq-question">Who can benefit from your services?</div>
+      <div class="faq-answer">
+        Our services are open to anyone seeking mental health support, including individuals, families, and groups. Whether you're facing stress, anxiety, depression, or other challenges, we're here to help.
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <div class="faq-question">How can I book an appointment?</div>
+      <div class="faq-answer">
+        You can book an appointment by calling us at 1-800-400-3322, emailing us at IntanMindsCentre@gmail.com, or using the appointment booking form on our website.
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <div class="faq-question">Do you offer online consultations?</div>
+      <div class="faq-answer">
+        Yes, we offer online consultations for clients who prefer virtual sessions. This is especially helpful for those who cannot visit our center in person.
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <div class="faq-question">Are the sessions confidential?</div>
+      <div class="faq-answer">
+        Absolutely. Your privacy is our top priority. All sessions and client information are strictly confidential, following professional ethical standards.
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <div class="faq-question">How do you ensure a welcoming and inclusive environment?</div>
+      <div class="faq-answer">
+        At Intan's Hopeful Mind Centre, we prioritize inclusivity and respect for all individuals. Our team is trained to provide culturally sensitive care and create a safe space for everyone.
+      </div>
+    </div>
+  </div>
+</main>
+
+<footer>
+  <p>&copy; 2024 Intan's Hopeful Minds Centre. All rights reserved.</p>
+</footer>
+
+<script>
+ const faqQuestions = document.querySelectorAll('.faq-question');
+faqQuestions.forEach(question => {
+  question.addEventListener('click', () => {
+    const faqItem = question.parentElement; 
+    faqItem.classList.toggle('active');
+  });
+});
+</script>
+
+</body>
+</html>

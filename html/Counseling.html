@@ -1,0 +1,81 @@
+<html>
+<head>
+  <title>Counseling and Therapy - Intan's Hopeful Minds Centre</title>
+  <link rel="stylesheet" href="../css/Counseling.css">
+  <script src="../js/Counseling.js"></script>
+</head>
+<body>
+<header>
+  <img src="../images/LogoCentre.png" alt="Mental Health Guidance Centre Logo" class="logo">
+  <nav>
+    <ul>
+      <li><a href="../index.html">Home</a></li>
+      <li><a href="../html/AboutUs.html">About Us</a></li>
+      <li><a href="../html/Services.html">Services</a></li>
+      <li><a href="../html/Feedback.html">Feedback</a></li>
+      <li>
+        <a href="#">More</a>
+        <ul class="dropdown">
+          <li><a href="../html/GetHelp.html">Get Help</a></li>
+          <li><a href="../html/Faqs.html">FAQs</a></li>
+        </ul>
+      </li>
+    </ul>
+  </nav>
+</header>
+
+<main>
+  <!-- Services Section -->
+  <section class="services-section">
+    <h2>Our Counseling Services</h2>
+    <div class="services-container">
+      <div class="service-item">
+        <h3>Individual Counseling</h3>
+        <p>We provide one-on-one counseling sessions to help you manage stress, anxiety, depression, or other personal challenges.</p>
+      </div>
+      <div class="service-item">
+        <h3>Couples Counseling</h3>
+        <p>Helping couples navigate communication barriers, trust issues, and relationship conflicts to rebuild harmony.</p>
+      </div>
+      <div class="service-item">
+        <h3>Family Therapy</h3>
+        <p>Focusing on improving family dynamics and relationships through guided sessions with family members.</p>
+      </div>
+      <div class="service-item">
+        <h3>Group Therapy</h3>
+        <p>A supportive environment where individuals facing similar challenges can connect and grow together.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Counseling Form Section -->
+  <section class="counseling-form-section">
+    <h2>Counseling Session Booking Form</h2>
+    <p>We are here to support you. Please fill out the form below to request a counseling session.</p>
+    <form id="counselingForm" onsubmit="return submitForm()">
+      <label for="name">Full Name:</label>
+      <input type="text" id="name" name="name" placeholder="Enter your full name" required>
+
+      <label for="email">Email Address:</label>
+      <input type="email" id="email" name="email" placeholder="Enter your email address" required>
+
+      <label for="phone">Phone Number:</label>
+      <input type="text" id="phone" name="phone" placeholder="Enter your phone number">
+
+      <label for="message">Message:</label>
+      <textarea id="message" name="message" rows="5" placeholder="Describe your counseling needs" required></textarea>
+
+      <input type="submit" value="Submit">
+    </form>
+
+    <div id="successMessage" style="display: none; margin-top: 20px; padding: 10px; background: #d4edda; color: #155724; border-radius: 5px;">
+      Thank you! Your request has been submitted successfully.
+    </div>
+  </section>
+</main>
+
+<footer>
+  <p>&copy; 2024 Intan's Hopeful Minds Centre. All rights reserved.</p>
+</footer>
+</body>
+</html>

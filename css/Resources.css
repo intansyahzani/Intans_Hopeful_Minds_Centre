@@ -1,0 +1,311 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: 'Arial', sans-serif;
+}
+
+body {
+  background: linear-gradient(to bottom, #e0f7fa, #ffffff);
+  color: #333;
+  line-height: 1.8;
+  overflow-x: hidden;
+}
+
+header {
+  background-color: #00695c; 
+  padding: 1rem 2rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  position: fixed;
+  top: 0;
+  width: 100%;
+  z-index: 1000;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+}
+
+.logo {
+  height: 50px;
+}
+
+nav ul {
+  list-style-type: none;
+  display: flex;
+}
+
+nav ul li {
+  margin: 0 20px;
+  position: relative; 
+}
+
+nav ul li a {
+  color: #fff;
+  white-space: nowrap;
+  text-decoration: none;
+  font-size: 1.1rem;
+  padding: 10px 15px;
+  border-radius: 25px;
+  transition: background-color 0.3s ease, transform 0.3s ease;
+}
+
+nav ul li a:hover {
+  background-color: rgba(255, 255, 255, 0.2);
+  transform: translateY(-2px);
+  white-space: nowrap;
+}
+
+/* Dropdown Menu Styling */
+nav ul li .dropdown {
+  display: none; 
+  position: absolute; 
+  top: 100%;
+  left: 0;
+  background-color: #004d40;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2); 
+  border-radius: 8px;
+  list-style: none;
+  z-index: 1000;
+  padding: 10px 0;
+}
+
+nav ul li .dropdown li {
+  margin: 0;
+}
+
+nav ul li .dropdown li a {
+  padding: 10px 15px;
+  display: block;
+  color: #fff;
+  text-decoration: none;
+  transition: background-color 0.3s ease; 
+}
+
+nav ul li .dropdown li a:hover {
+  background-color: rgba(255, 255, 255, 0.2);
+}
+
+nav ul li:hover .dropdown {
+  display: block; 
+}
+
+main {
+  padding: 90px 20px 50px;
+  margin-top: 70px;
+  background: #f9f9f9;
+}
+
+.workshop-image {
+  width: 100%;
+  height: auto;
+  border-radius: 10px;
+  margin-bottom: 15px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.workshop-image:hover {
+  transform: scale(1.05);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+}
+
+.workshop-section {
+  background: linear-gradient(to bottom, #ffffff, #e8f5e9);
+  padding: 40px;
+  margin-bottom: 40px;
+  border-radius: 15px;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.1);
+  animation: fadeInUp 1s ease;
+}
+
+.workshop-section h2 {
+  text-align: center;
+  font-size: 2rem;
+  color: #004d40;
+  margin-bottom: 30px;
+}
+
+.workshops {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.workshop-item {
+  flex: 1;
+  min-width: 250px;
+  max-width: 300px;
+  padding: 20px;
+  background: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+  text-align: center;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  animation: fadeInScale 1s ease;
+}
+
+.workshop-item:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.2);
+}
+
+.workshop-item h3 {
+  color: #00695c;
+  font-size: 1.4rem;
+  margin-bottom: 15px;
+}
+
+.workshop-item p {
+  font-size: 1rem;
+  color: #555;
+}
+
+.about-section {
+  background: #ffffff;
+  padding: 40px;
+  margin: 40px auto;
+  max-width: 1200px;
+  border-radius: 15px;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.1);
+  text-align: center;
+  animation: fadeIn 1s ease;
+}
+
+.about-section h1 {
+  font-size: 2.2rem;
+  color: #004d40;
+  margin-bottom: 20px;
+}
+
+.about-section p {
+  font-size: 1rem;
+  color: #666;
+  margin-bottom: 30px;
+}
+
+.content {
+  background: #f1f8e9;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  margin-bottom: 20px;
+  animation: fadeInUp 1s ease;
+}
+
+.content h2 {
+  color: #00695c;
+  font-size: 1.6rem;
+  margin-bottom: 15px;
+}
+
+.content ul {
+  list-style: none;
+  padding: 0;
+}
+
+.content ul li {
+  margin: 10px 0;
+}
+
+.content ul li a {
+  text-decoration: none;
+  color: #004d40;
+  font-weight: bold;
+  transition: color 0.3s ease;
+}
+
+.content ul li a:hover {
+  color:  #00695c;
+  background-color: rgba(0, 150, 136, 0.1);
+  text-decoration: underline;
+  transform: scale(1.05);
+  cursor: pointer;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); 
+}
+
+footer {
+   text-align: center;
+   padding: 15px;
+   background-color: #00695c;
+   color: white;
+   font-family: 'Roboto', sans-serif;
+}
+
+/* Keyframe Animations */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fadeInScale {
+  from {
+    opacity: 0;
+    transform: scale(0.8);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@keyframes slideInDown {
+  from {
+    transform: translateY(-50px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+@keyframes slideInUp {
+  from {
+    transform: translateY(50px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  header {
+    padding: 1rem;
+  }
+
+  nav ul {
+    flex-direction: row;
+    align-items: center;
+  }
+
+  nav ul li {
+    margin: 10px 0;
+  }
+
+  .workshops {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .workshop-item {
+    max-width: 90%;
+  }
+}

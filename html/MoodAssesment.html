@@ -1,0 +1,163 @@
+<html>
+<head>
+	<meta charset="UTF-8">
+    <title>Mood & Stress Assessment - Intan's Hopeful Minds Centre</title>
+    <link rel="stylesheet" href="../css/Mood.css">
+	<script src="../js/Mood.js"></script>
+</head>
+<body>
+    <!-- Header with navigation menu -->
+    <header>
+        <img src="../images/LogoCentre.png" alt="Intan's Hopeful Minds Centre Logo" class="logo">
+        <nav>
+    <ul>
+        <li><a href="../index.html">Home</a></li>
+        <li><a href="../html/AboutUs.html">About Us</a></li>
+        <li><a href="../html/Services.html">Services</a></li>
+        <li><a href="../html/Feedback.html">Feedback</a></li>
+        <li>
+            <a href="#">More</a>
+            <ul class="dropdown">
+                <li><a href="../html/GetHelp.html">Get Help</a></li>
+                <li><a href="../html/Faqs.html">FAQs</a></li>
+            </ul>
+        </li>
+    </ul>
+</nav>
+    </header>
+    
+    <main>
+        <section class="assessment-section">
+            <h2>Mood & Stress Assessment</h2>
+            <p>Please answer the following questions to assess your mood and stress levels.</p>
+			
+			 <div class="scale-info">
+                <h3>Scale Information</h3>
+                <p>
+                    <strong>0–20:</strong> Low Mood & Stress<br>
+                    <strong>21–40:</strong> Moderate Mood & Stress<br>
+                    <strong>41–60:</strong> High Mood & Stress<br>
+                    <strong>61–80:</strong> Very High Mood & Stress<br>
+                    <strong>81–100:</strong> Critical Mood & Stress
+                </p>
+            </div>
+
+            <!-- Add Image here -->
+            <img src="../images/Mood.jpg" alt="Mood and Stress Image" class="assessment-image">
+            
+            <form id="mood-form">
+                <!-- Question 1 -->
+                <div class="question">
+                    <label for="mood-1">1. How often do you feel emotionally balanced?</label>
+                    <input type="radio" name="mood-1" value="2"> Never
+                    <input type="radio" name="mood-1" value="4"> Rarely
+                    <input type="radio" name="mood-1" value="6"> Sometimes
+                    <input type="radio" name="mood-1" value="8"> Often
+                    <input type="radio" name="mood-1" value="10"> Always
+                </div>
+                
+                <!-- Question 2 -->
+                <div class="question">
+                    <label for="mood-2">2. Do you feel your mood fluctuates throughout the day?</label>
+                    <input type="radio" name="mood-2" value="2"> Never
+                    <input type="radio" name="mood-2" value="4"> Rarely
+                    <input type="radio" name="mood-2" value="6"> Sometimes
+                    <input type="radio" name="mood-2" value="8"> Often
+                    <input type="radio" name="mood-2" value="10"> Always
+                </div>
+                
+                <!-- Question 3 -->
+                <div class="question">
+                    <label for="mood-3">3. Do you struggle to focus due to stress or emotional overwhelm?</label>
+                    <input type="radio" name="mood-3" value="2"> Never
+                    <input type="radio" name="mood-3" value="4"> Rarely
+                    <input type="radio" name="mood-3" value="6"> Sometimes
+                    <input type="radio" name="mood-3" value="8"> Often
+                    <input type="radio" name="mood-3" value="10"> Always
+                </div>
+                
+                <!-- Question 4 -->
+                <div class="question">
+                    <label for="mood-4">4. How often do you feel physically drained due to stress?</label>
+                    <input type="radio" name="mood-4" value="2"> Never
+                    <input type="radio" name="mood-4" value="4"> Rarely
+                    <input type="radio" name="mood-4" value="6"> Sometimes
+                    <input type="radio" name="mood-4" value="8"> Often
+                    <input type="radio" name="mood-4" value="10"> Always
+                </div>
+                
+                <!-- Question 5 -->
+                <div class="question">
+                    <label for="mood-5">5. How often do you feel irritable or short-tempered?</label>
+                    <input type="radio" name="mood-5" value="2"> Never
+                    <input type="radio" name="mood-5" value="4"> Rarely
+                    <input type="radio" name="mood-5" value="6"> Sometimes
+                    <input type="radio" name="mood-5" value="8"> Often
+                    <input type="radio" name="mood-5" value="10"> Always
+                </div>
+                
+                <!-- Question 6 -->
+                <div class="question">
+                    <label for="mood-6">6. How often do you feel anxious or stressed?</label>
+                    <input type="radio" name="mood-6" value="2"> Never
+                    <input type="radio" name="mood-6" value="4"> Rarely
+                    <input type="radio" name="mood-6" value="6"> Sometimes
+                    <input type="radio" name="mood-6" value="8"> Often
+                    <input type="radio" name="mood-6" value="10"> Always
+                </div>
+                
+                <!-- Question 7 -->
+                <div class="question">
+                    <label for="mood-7">7. How often do you take time for yourself to relax or de-stress?</label>
+                    <input type="radio" name="mood-7" value="2"> Never
+                    <input type="radio" name="mood-7" value="4"> Rarely
+                    <input type="radio" name="mood-7" value="6"> Sometimes
+                    <input type="radio" name="mood-7" value="8"> Often
+                    <input type="radio" name="mood-7" value="10"> Always
+                </div>
+                
+                <!-- Question 8 -->
+                <div class="question">
+                    <label for="mood-8">8. Do you feel overwhelmed by your responsibilities?</label>
+                    <input type="radio" name="mood-8" value="2"> Never
+                    <input type="radio" name="mood-8" value="4"> Rarely
+                    <input type="radio" name="mood-8" value="6"> Sometimes
+                    <input type="radio" name="mood-8" value="8"> Often
+                    <input type="radio" name="mood-8" value="10"> Always
+                </div>
+                
+                <!-- Question 9 -->
+                <div class="question">
+                    <label for="mood-9">9. How often do you feel sad or depressed?</label>
+                    <input type="radio" name="mood-9" value="2"> Never
+                    <input type="radio" name="mood-9" value="4"> Rarely
+                    <input type="radio" name="mood-9" value="6"> Sometimes
+                    <input type="radio" name="mood-9" value="8"> Often
+                    <input type="radio" name="mood-9" value="10"> Always
+                </div>
+                
+                <!-- Question 10 -->
+                <div class="question">
+                    <label for="mood-10">10. How would you rate your overall mood today?</label>
+                    <input type="radio" name="mood-10" value="2"> Very Good
+                    <input type="radio" name="mood-10" value="4"> Good
+                    <input type="radio" name="mood-10" value="6"> Neutral
+                    <input type="radio" name="mood-10" value="8"> Bad
+                    <input type="radio" name="mood-10" value="10"> Very Bad
+                </div>
+                
+                <!-- Submit Button -->
+                <div class="submit-button">
+                    <button type="submit">Submit</button>
+                </div>
+				
+				 <div id="result-area"></div>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2024 Intan's Hopeful Minds Centre. All rights reserved.</p>
+    </footer>
+</body>
+</html>

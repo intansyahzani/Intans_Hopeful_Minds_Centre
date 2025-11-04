@@ -1,0 +1,193 @@
+* {
+  box-sizing: border-box;
+  font-family: 'Arial', sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  margin: 0;
+  font-family: 'Verdana', 'Arial', sans-serif;
+  color: #333;
+  line-height: 1.8;
+  background: linear-gradient(rgba(0, 150, 136, 0.3), rgba(0, 150, 136, 0.3)), 
+              url('../images/Feedback.jpg') no-repeat center center/cover;
+  background-attachment: fixed;
+}
+
+/* Header */
+header {
+  background-color: #00695c; 
+  padding: 1rem 2rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  position: fixed;
+  top: 0;
+  width: 100%;
+  z-index: 1000;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.15);
+}
+
+.logo {
+  height: 50px;
+}
+
+nav ul {
+  list-style-type: none;
+  display: flex;
+}
+
+nav ul li {
+  margin: 0 20px;
+  position: relative; 
+}
+
+nav ul li a {
+  color: #fff;
+  white-space: nowrap;
+  text-decoration: none;
+  font-size: 1.1rem;
+  padding: 10px 15px;
+  border-radius: 25px;
+  transition: background-color 0.3s ease, transform 0.3s ease;
+}
+
+nav ul li a:hover {
+  background-color: rgba(255, 255, 255, 0.2);
+  transform: translateY(-2px);
+  white-space: nowrap;
+}
+
+/* Dropdown Menu Styling */
+nav ul li .dropdown {
+  display: none; 
+  position: absolute; 
+  top: 100%; 
+  left: 0;
+  background-color: #004d40; 
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2); 
+  border-radius: 8px;
+  list-style: none;
+  z-index: 1000;
+  padding: 10px 0;
+}
+
+nav ul li .dropdown li {
+  margin: 0;
+}
+
+nav ul li .dropdown li a {
+  padding: 10px 15px;
+  display: block;
+  color: #fff;
+  text-decoration: none;
+  transition: background-color 0.3s ease;
+}
+
+nav ul li .dropdown li a:hover {
+  background-color: rgba(255, 255, 255, 0.2);
+
+}
+
+nav ul li:hover .dropdown {
+  display: block; 
+}
+
+main {
+  padding: 60px 20px;
+  margin-top: 70px; 
+}
+h1 {
+	border-bottom: 2px solid #004d40;
+    text-align: center;
+    color: #004d40;
+	font-family: 'Poppins', sans-serif;
+	font-size: 2rem;
+}
+
+/* Feedback section styles */
+.feedback-section {
+    padding: 30px;
+    max-width: 800px;
+    margin: 0 auto;
+    background-color: white;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+	animation: fadeIn 1s ease-in-out;
+}
+
+.feedback-card {
+    background-color: #f9f9f9;
+    padding: 20px;
+    margin: 15px 0;
+    border-radius: 5px;
+    box-shadow: 0 2px 3px rgba(0, 0, 0, 0.1);
+	animation: slideIn 0.5s ease-in-out;
+}
+
+.feedback-text {
+    font-style: italic;
+    font-size: 16px;
+    color: #555;
+}
+
+.client-name {
+    text-align: right;
+    font-weight: bold;
+	font-style: italic;
+    color: #007a5a;
+    margin-top: 10px;
+}
+
+footer {
+    text-align: center;
+    padding: 15px;
+    background-color: #00695c;
+    color: white;
+    font-family: 'Roboto', sans-serif;
+}
+
+/* Keyframe Animation */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes slideIn {
+  from {
+    opacity: 0;
+    transform: translateX(-20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+	header {
+    padding: 1rem;
+  }
+
+  nav ul {
+    flex-direction: row;
+    align-items: center;
+  }
+
+  nav ul li {
+    margin: 10px 0;
+  }
+
+  main {
+    padding: 20px;
+  }
+}
+
